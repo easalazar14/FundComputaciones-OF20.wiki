@@ -10,19 +10,19 @@ FECHA DE ENTREGA: 15/10/2019
 Para hacer la conversión de decimal a binario, hay que ir dividiendo el número decimal entre dos y anotar en una columna a la derecha el resto (un 0 si el resultado de la división es par y un 1 si es impar).
 EJEMPLOS
 	
-84|2	
-42|2	
-21|2	                       84=10101002
-10|2
- 5|2
- 1|
+84÷2	
+42÷2	
+21÷2	                       84=10101002
+10÷2
+ 5÷2
+ 1
 
-35|2	
-17|2	
- 8|2	                        35=1999112
- 4|2
- 2|2
- 1|
+35÷2	
+17÷2	
+ 8÷2	                        35=1999112
+ 4÷2
+ 2÷2
+ 1
 
 •	Conversión de binario a decimal
 Para pasar un binario a un número decimal, empezamos por la derecha y vamos multiplicando cada cifra por las sucesivas potencias de 2, avanzando hacia la izquierda.
