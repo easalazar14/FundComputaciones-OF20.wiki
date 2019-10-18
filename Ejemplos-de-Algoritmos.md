@@ -1,4 +1,5 @@
 TAREA 1
+
 NOMBRE: Erick Alexander Salazar Loaiza	
 MATERIA: Fundamentos Computacionales
 FECHA DE ENTREGA: 15/10/2019	
@@ -41,9 +42,7 @@ FECHA DE ENTREGA: 15/10/2019
 
 
 
-
-
-	Proponer al menos 3 algoritmos que resuelvan problemas matemáticos.
+* Proponer al menos 3 algoritmos que resuelvan problemas matemáticos.
 
 1.	Como realizar la suma de 2 números de 3 dígitos.
 •	Colocar un numero debajo del otro de forma horizontal
@@ -66,4 +65,3 @@ FECHA DE ENTREGA: 15/10/2019
 •	Multiplicar el 2 por cada valor del otro paréntesis
 •	Aplicar ley de signos nuevamente
 •	Sumar lo obtenido
- 
