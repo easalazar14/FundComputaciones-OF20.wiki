@@ -12,17 +12,21 @@ EJEMPLOS
 	
 84÷2	
 42÷2	
-21÷2	                       84=10101002
+21÷2	                       
 10÷2
  5÷2
  1
 
+84=10101002
+
 35÷2	
 17÷2	
- 8÷2	                        35=1999112
+ 8÷2	                   
  4÷2
  2÷2
  1
+
+35=1999112
 
 •	Conversión de binario a decimal
 Para pasar un binario a un número decimal, empezamos por la derecha y vamos multiplicando cada cifra por las sucesivas potencias de 2, avanzando hacia la izquierda.
