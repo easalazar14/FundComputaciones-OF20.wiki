@@ -54,6 +54,7 @@ FECHA DE ENTREGA: 15/10/2019
 •	Si el resultado es mayor a 10 se coloca el valor obtenido total.
 
 2.	Como multiplicar 2 fracciones
+•       Colocar las 2 fracciones una frente a otra
 •	Multiplicar numerador por numerador
 •	Multiplicar denominador por denominador
 •	Realizar la simplificación para hallar un menor valor al del resultado
