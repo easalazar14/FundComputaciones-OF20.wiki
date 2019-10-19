@@ -57,7 +57,7 @@ FECHA DE ENTREGA: 15/10/2019
 •	Multiplicar numerador por numerador
 •	Multiplicar denominador por denominador
 •	Realizar la simplificación para hallar un menor valor al del resultado
-•	Paréntesis
+•	Escribir el total
 
 3.	(5+2)(2-4)
 •	Multiplicar el 5 por cada valor del otro paréntesis
