@@ -54,83 +54,151 @@ b) dsctamt
 No podría ser porque para un programador inicial podría ser muy confuso.
 
 c) discountAmount
+
 Si puede ser porque usa el correcto uso del lenguaje de programación.
+
 d) discount Amount
+
 No porque en el lenguaje de programación no deben existir espacios porque si no se las consideraría 2 variables diferentes.
+
 e) discount
+
 Podría ser si en el problema solo plantea un descuento y no uno en especial.
+
 f) discountAmountForEachNewCustomer
+
 Puede ser por que está bien escrito en lenguaje de programación.
+
+
 g) discountYear2013
+
 Igualmente puede ser pero si no se pide nada mas en especifico. 
+
 h) 2013Discountyear
+
 No puede ser porque una variable siempre debe iniciar con una letra.
+
 
 2. Si productCost y productPrice son variables numéricas y productName es una variable de cadena, ¿cuáles de las siguientes declaraciones son asignaciones válidas? Si una
 declaración no lo es, explique por qué no.
+
 a) productCost = 100
+
 Si.
+
 b) productPrice = productCost
+
 No, solo se pueden usar números enteros o decimales.
+
 c) productPrice = productName
+
 No porque productName es una cadena.
+
 d) productPrice = “24.95”
+
 No porque las comillas significan cadena.
+
 e) 15.67 = productCost
+
 No, porque una variable debe empezar con una letra.
+
 f) productCost = $1,345.52
+
 No, porque en las variables numéricas no se pueden usar caracteres($)
+
 g) productCost = productPrice - 10
+
 No, porque no se puede usar letras en las variables numéricas.
+
 h) productName = “tapete para ratón”
+
 Si
+
 i) productCost + 20 = productPrice
+
 Una variable no puede contener espacios.
+
 j) productName = 3-inch nails
+
 Una variable de cadena no puede realizar operaciones aritméticas.
+
 k) productName = 43
+
 Una variable de cadena no puede tener números enteros ni decimales.
+
 l) productName = “44”
+
 No, una cadena no puede contener números.
+
 m) “99” = productName
+
 Una variable siempre debe iniciar con una letra minúscula.
+
 n) productName = brush
+
 En la variable cadena lo almacenado debe estar encerrado por comillas "".
+
 o) battery = productName
+
 No, porque la variable siempre debe ir primero y debe estar encerrado por comillas.
+
 p) productPrice = productPrice
+
 No, se pueden almacenar letras en la variable numérica.
+
 q) productName = productCost
+
 Necesita estar encerrado por comillas "".
 
 
 
+
 3. Suponga que income = 8 y expense = 6. ¿Cuál es el valor de cada una de las siguientes expresiones?
+
 a) income + expense * 2
-**8+6*2**
-**8+12**
-20
+
+   **8+6*2**
+
+   **8+12**
+   
+   20
 
 b) income + 4 – expense / 2
-8+4-**6/2**
-**8+4**-3
-**12-3**
-9
+
+   8+4-**6/2**
+   
+   **8+4**-3
+
+   **12-3**
+
+   9
 
 c) (income + expense) * 2
-(**8+6**)*2
-**14*2**
-28
+
+   (**8+6**)*2
+
+   **14*2**
+
+   28
 
 d) income – 3 * 2 + expense
-8-**3*2**+6
-**8-6**+6
-**2+6**
-8
+
+   8-**3*2**+6
+
+   **8-6**+6
+
+   **2+6**
+
+   8
 
 e) 4 * ((income – expense) + 2) + 10
-4*((**8-6**)+2)+10
-4*(**2+2**)+10
-4*4+10
-**16*10**
-160
+
+   4*((**8-6**)+2)+10
+
+   4*(**2+2**)+10
+
+   **4*4**+10
+
+   **16*10**
+
+   160
