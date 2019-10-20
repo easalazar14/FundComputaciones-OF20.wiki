@@ -35,9 +35,8 @@
 -Represente, utilizando los operadores y los símbolos de lógica simbólica, las expresiones que se proponen.
 
 1. **Ontoora** es igual a **PrecioProcto** multiplicado por el **Precionitario**, menos el **ontoescento** que se haya autorizado.
+
 Monto obra ← (Precio producto * Precio unitario)- Monto descuento 
-
-
 
 
 
@@ -47,9 +46,13 @@ Monto obra ← (Precio producto * Precio unitario)- Monto descuento
 adecuado para usted. 
 
 a) d
+
 No puede ser porque no dice nada de lo que estaría describiendo.
+
 b) dsctamt
+
 No podría ser porque para un programador inicial podría ser muy confuso.
+
 c) discountAmount
 Si puede ser porque usa el correcto uso del lenguaje de programación.
 d) discount Amount
