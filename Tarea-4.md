@@ -2,9 +2,13 @@
  Resuelva las expresiones, una por una, en orden de precedencia.Subraye en cada línea la expresión que ha de resolverse.
 
 1. 48+**25*10**/4+5
+
 48+**250/4**+5
+
 **48+62.5**+5
+
 **110.5+5**
+
 115.5
 
 2. **50/5**>30 V 2=2
