@@ -38,6 +38,9 @@
 
 Monto obra ← (Precio producto * Precio unitario)- Monto descuento 
 
+• A tori a ci n re ito sólo es posible si onto o ra es menor que r ito is onible .
+
+• ec a o re ito es lo contrario a A tori aci n r ito.
 
 
 -Desarrollar los ejercicios del libro Farrell. Capitulo 2, pag. 79 - Ejercicios 1,2 y 3
