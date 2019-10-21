@@ -205,3 +205,7 @@ e) 4 * ((income – expense) + 2) + 10
    **16*10**
 
    160
+
+- Se requiere crear una cuenta de correo electrónico.
+
+NOMBRE DE LA VARIABLE       DESCRIPCIÓN      TIPO DE DATO    DOMINIO
