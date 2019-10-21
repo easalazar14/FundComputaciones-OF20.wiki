@@ -208,15 +208,15 @@ e) 4 * ((income – expense) + 2) + 10
 
 - Se requiere crear una cuenta de correo electrónico.
 
-NOMBRE DE LA VARIABLE       DESCRIPCIÓN            TIPO DE DATO              DOMINIO
+NOMBRE DE LA VARIABLE    |   DESCRIPCIÓN      |      TIPO DE DATO        |      DOMINIO
  
-ingreCorreo              Ingresar el correo           Cadena         x(50)[{A-Z},{a-z},{0-9},{@}]
+ingreCorreo      |        Ingresar el correo      |    Cadena    |     x(50)[{A-Z},{a-z},{0-9},{@}]
 
-ingreContra          Ingresar nueva contraseña        Cadena         x(20)[{A-Z},{a-z},{0-9}]
+ingreContra    |      Ingresar nueva contraseña    |    Cadena    |     x(20)[{A-Z},{a-z},{0-9}]
 
-fechaNacim          Ingresar fecha de nacimiento      Fecha          f(20)[D/M/Y]
+fechaNacim     |     Ingresar fecha de nacimiento  |    Fecha    |      f(20)[D/M/Y]
 
-numecel             Ingresar numero de celular        Entero         i(16)[1{593},(0-9}]
+numecel       |      Ingresar numero de celular    |    Entero     |    i(16)[1{593},(0-9}]
 
 
 -Se requiere resolver una regla de tres simple 
