@@ -220,3 +220,17 @@ numecel       |      Ingresar numero de celular    |    Entero     |    i(16)[1{
 
 
 -Se requiere resolver una regla de tres simple 
+
+NOMBRE DE LA VARIABLE | DESCRIPCION | TIPO DE DATO | DOMINIO
+
+num_1 | Ingresar el primer número | Entero | i[0-n]
+
+num_2 | Ingresar el segundo número | Entero | i[0-n]
+
+num_3 | Ingresar el tercer número | Entero | i[0-n]
+
+multi2y3 | Multiplicacion del segundo con el tercer numero | i[0-n]
+
+divi_Multiy1 | Division de la multiplicación con el primer numero | Entero | i[0-n]
+
+Total | Total conseguido | Entero | i[0-n]
