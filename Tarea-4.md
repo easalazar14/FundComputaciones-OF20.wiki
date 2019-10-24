@@ -34,13 +34,17 @@
 
 -Represente, utilizando los operadores y los símbolos de lógica simbólica, las expresiones que se proponen.
 
-1. **Ontoora** es igual a **PrecioProcto** multiplicado por el **Precionitario**, menos el **ontoescento** que se haya autorizado.
+1. **MontoCompra** es igual a **PrecioProducto** multiplicado por el **Preciounitario**, menos el **MontoDescuento** que se haya autorizado.
 
-Monto obra ← (Precio producto * Precio unitario)- Monto descuento 
+Monto compra ← (Precio producto * Precio unitario)- Monto descuento 
 
-2. A tori a ci n re ito sólo es posible si onto o ra es menor que r ito is onible .
+2. AutorizacionCredito sólo es posible si MontoCompra es menor que CreditoDisponible.
 
-3. ec a o re ito es lo contrario a A tori aci n r ito.
+AutorizacionCredito <- MontoCompra < CreditoDisponible
+
+3. RechazoCredito es lo contrario a AutorizacionCredito.
+
+RechazoCredito <- AutorizacionCredito
 
 
 -Desarrollar los ejercicios del libro Farrell. Capitulo 2, pag. 79 - Ejercicios 1,2 y 3
@@ -50,11 +54,11 @@ adecuado para usted.
 
 a) d
 
-No puede ser porque no dice nada de lo que estaría describiendo.
+Si, pero tendria que especificar
 
 b) dsctamt
 
-No podría ser porque para un programador inicial podría ser muy confuso.
+Si puedeser
 
 c) discountAmount
 
@@ -71,7 +75,6 @@ Podría ser si en el problema solo plantea un descuento y no uno en especial.
 f) discountAmountForEachNewCustomer
 
 Puede ser por que está bien escrito en lenguaje de programación.
-
 
 g) discountYear2013
 
@@ -91,7 +94,7 @@ Si.
 
 b) productPrice = productCost
 
-No, solo se pueden usar números enteros o decimales.
+Si.
 
 c) productPrice = productName
 
@@ -103,15 +106,15 @@ No porque las comillas significan cadena.
 
 e) 15.67 = productCost
 
-No, porque una variable debe empezar con una letra.
+Si es.
 
 f) productCost = $1,345.52
 
-No, porque en las variables numéricas no se pueden usar caracteres($)
+Valida
 
 g) productCost = productPrice - 10
 
-No, porque no se puede usar letras en las variables numéricas.
+Si.
 
 h) productName = “tapete para ratón”
 
@@ -119,7 +122,7 @@ Si
 
 i) productCost + 20 = productPrice
 
-Una variable no puede contener espacios.
+Si puede
 
 j) productName = 3-inch nails
 
@@ -143,16 +146,15 @@ En la variable cadena lo almacenado debe estar encerrado por comillas "".
 
 o) battery = productName
 
-No, porque la variable siempre debe ir primero y debe estar encerrado por comillas.
+Si.
 
 p) productPrice = productPrice
 
-No, se pueden almacenar letras en la variable numérica.
+Si.
 
 q) productName = productCost
 
-Necesita estar encerrado por comillas "".
-
+No, porque la variable productCost es numérica. 
 
 
 
