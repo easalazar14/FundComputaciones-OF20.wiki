@@ -1,6 +1,8 @@
-Desarrollar el algoritmo en lenguaje natural, el algoritmo orientado a datos y miniespecificaciones
+Desarrollar el algoritmo en lenguaje natural, el algoritmo orientado a datos y miniespecificaciones.
 
 - Obtención de promedios
+
+Algoritmo en lenguaje natural
 
 Inicio
 
@@ -19,6 +21,7 @@ Calcular el subtotal de la suma de las notas
 Dividir el subtotal de  las sumas para el numero de notas
 
 Entregar promedio
+
 
 Algoritmo orientado a objetos
 
@@ -46,7 +49,7 @@ Miniespecificación
 
 //Declaración de variables
 
-  not1; not2; not3; not4; sum; prom; d[0-n]
+  not1, not2, not3, not4, sum, prom, d[0-n]
 
   nomb, x(50)
 
@@ -54,9 +57,25 @@ Miniespecificación
 
 //Inicializacion de variables
 
-  not1=0; not2=0; not3=0; not4=0; sum=0; prom=0; numNot=0
+  not1=0, not2=0, not3=0, not4=0, sum=0, prom=0, numNot=0
 
 //Proceso de datos
+
+  <<Ingresar nota 1
+ 
+  >>not1
+
+  <<Ingresar nota 2
+
+  >>not2
+
+  <<Ingresar nota 3
+
+  >>not3
+
+  <<Ingresar nota 4
+
+  >>not4
 
   sum ← (not1 + not2 + not3 + not4) 
 
@@ -64,7 +83,63 @@ Miniespecificación
 
   prom ← (subt)
   
+  <<"El promedio de la nota es: ", + prom
+
 Fin
 
--Conversión de litros a galones
+**CONVERSIÓN DE LITROS A GALONES**
 
+**Algoritmo de lenguaje natural**
+
+Inicio
+
+1. Ingresar cantidad de litros
+
+2. Multiplicar el numero de litros por 0.264172
+
+3. Dividir el resultado entre 1
+
+4. Presentar la cantidad en galones
+
+Final
+
+**Algoritmo orientado a datos**
+
+Inicio
+
+1. Ingresar cantidad de litros (litr d(0-n))
+
+2. Multiplicar la cantidad de litros por 0.264172 (mul = litr * 0.264172)
+
+3. Dividir el resultado entre 1 (galo = mul / 1)
+
+4. Presentar la conversión (gal d(0-n) 
+
+Fin
+
+**MINIESPECIFICACIÓN**
+
+Inicio
+
+//Declaración de variables
+  
+  litr, galo d[0-n]
+
+//Inicialización de variables
+
+  num<-0, gal<-0
+
+//Proceso de datos
+
+  <<Ingresar cantidad de litros
+  
+  >>litr
+
+  mul = (litr * 0.264172)
+
+  galo = (mul / 1)
+
+  <<"El resultado de la conversión es: ", + galo
+
+Fin
+  
