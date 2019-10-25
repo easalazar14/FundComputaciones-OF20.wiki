@@ -1,8 +1,8 @@
-Desarrollar el algoritmo en lenguaje natural, el algoritmo orientado a datos y miniespecificaciones.
+- Desarrollar el algoritmo en lenguaje natural, el algoritmo orientado a datos y miniespecificaciones.
 
-- Obtención de promedios
+**OBTENCIÓN DE PROMEDIOS**
 
-Algoritmo en lenguaje natural
+**Algoritmo en lenguaje natural**
 
 Inicio
 
@@ -22,8 +22,9 @@ Dividir el subtotal de  las sumas para el numero de notas
 
 Entregar promedio
 
+Fin
 
-Algoritmo orientado a objetos
+**Algoritmo orientado a objetos**
 
 Inicio
 
@@ -45,7 +46,11 @@ Inicio
 
 9. Entregar promedio (prom d[0-n] = subt)
 
+Fin
+
 Miniespecificación
+
+Inicio
 
 //Declaración de variables
 
