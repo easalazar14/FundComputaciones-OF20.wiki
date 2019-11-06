@@ -28,7 +28,7 @@ area ← (bas*h)/2
 
 Fin 
 
-**3.8 Cálculo de la longitud de una circunferencia de radio r**
+**Ejemplo 3.8 Cálculo de la longitud de una circunferencia de radio r**
 
 Inicio
 
@@ -78,7 +78,7 @@ gene=0, r=0, pi=3.1416, h=0, volu=0
 
 //Proceso
 
-h ← √g*g-r*r
+h ← √gene*gene-r*r
 
 volu ← (pi*r*r*h)/3
 
@@ -106,7 +106,7 @@ n_serv=0, conex=0
 
 //Proceso
 
-c ← n*(n-1)/2
+conex ← n_serv*(n_serv-1)/2
 
 << "Para una cantidad de servidores n= " + n_serv  + " existe un total de conexiones= " + conex
 
