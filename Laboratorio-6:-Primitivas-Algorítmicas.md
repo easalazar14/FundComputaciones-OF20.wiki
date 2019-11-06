@@ -1,4 +1,4 @@
-Ejemplo 3.7 Calculo del área de un triángulo 
+**Ejemplo 3.7 Calculo del área de un triángulo** 
 
 INICIO
 
@@ -28,7 +28,7 @@ area ← (bas*h)/2
 
 Fin 
 
-3.8 Cálculo de la longitud de una circunferencia de radio r
+**3.8 Cálculo de la longitud de una circunferencia de radio r**
 
 Inicio
 
@@ -54,7 +54,7 @@ long← (2*pi*r)
 
 Fin
 
-Ejemplo 3.9 Cálculo del volumen de un cono
+**Ejemplo 3.9 Cálculo del volumen de un cono**
 
 Inicio
 
@@ -86,7 +86,7 @@ volu ← (pi*r*r*h)/3
 
 Fin
 
-Ejemplo 3.10 Número total de conexiones entre los servidores de una red
+**Ejemplo 3.10 Número total de conexiones entre los servidores de una red**
 
 Inicio
 
@@ -112,7 +112,7 @@ c ← n*(n-1)/2
 
 Fin
 
-Ejemplo 3.11: Cálculo del número de metros cúbicos contaminados por una pila
+**Ejemplo 3.11: Cálculo del número de metros cúbicos contaminados por una pila**
 
 Inicio
 
@@ -138,7 +138,7 @@ contam ← 4*175*n_pers
 
 Fin
 
-Ejemplo 3.12 Cálculo de la resistencia total de un circuito en paralelo
+**Ejemplo 3.12 Cálculo de la resistencia total de un circuito en paralelo**
 
 Inicio
 
@@ -168,7 +168,7 @@ resisTot ← 1/((1/resis1)+(1/resis2))
 
 Fin
 
-Ejercicio 3.13 Área del trapecio circular
+**Ejercicio 3.13 Área del trapecio circular**
 
 Inicio
 
@@ -203,7 +203,7 @@ area ← (pi*(radiMa*radiMa-radiMe*radiMe)*amplGrad)/360
 
 Fin
 
-Ejemplo 3.14 Cálculo del valor presente
+**Ejemplo 3.14 Cálculo del valor presente**
 
 Inicio
 
@@ -235,7 +235,7 @@ valPres ← capit/(1+tasaInt)**anios
 
 Fin
 
-Ejemplo 3.15 Método de ciframiento de Caesar
+**Ejemplo 3.15 Método de ciframiento de Caesar**
 
  Inicio
 
