@@ -8,7 +8,7 @@ bas, h, area i(1-n)
 
 //Inicialización de variables
 
-bas=0, h=o, area=0
+bas←0, h←o, area←0
 
 //Entrada de datos
 
@@ -38,7 +38,7 @@ r, pi, long d(1-n)
 
 //Inicialización de las variables
 
-r=0, pi= 3.1416, long=0
+r←0, pi←3.1416, long←0
 
 //Entrada de datos
 
@@ -64,7 +64,7 @@ gene, r, pi, h, volu d(1-n)
 
 //Inicialización de las variables
 
-gene=0, r=0, pi=3.1416, h=0, volu=0 
+gene←0, r←0, pi←3.1416, h←0, volu←0 
 
 //Entrada de datos
 
@@ -96,7 +96,7 @@ n_serv, conex i(1-n)
 
 //Inicialización de las variables
 
-n_serv=0, conex=0
+n_serv←0, conex←0
  
 //Entrada de datos
 
@@ -122,7 +122,7 @@ n_pers, contam i(1-n)
 
 //Inicialización de las variables
 
-n_pers=0, contam=0
+n_pers←0, contam←0
  
 //Entrada de datos
 
@@ -148,7 +148,7 @@ resis1, resis2, resisTot d(1-n)
 
 //Inicialización de las variables
 
-resis1=0, resis2=0, resisTot=0
+resis1←0, resis2←0, resisTot←0
  
 //Entrada de datos
 
@@ -178,7 +178,7 @@ radiMa, radiMe, amplGrad, pi, area i(1-n)
 
 //Inicialización de las variables
 
-radiMa=0, radiMe=0, amplGrad=0, pi=3.1416, area=0
+radiMa←0, radiMe←0, amplGrad←0, pi←3.1416, area←0
  
 //Entrada de datos
 
@@ -215,7 +215,7 @@ tasaInt, valPres d(1-n)
 
 //Inicialización de las variables
 
-capit=0, anios=0, tasaInt=7/100, valPres=0
+capit←0, anios←0, tasaInt←7/100, valPres←0
  
 //Entrada de datos
 
@@ -245,7 +245,7 @@ digit, desplaz, cae i(1-n)
 
 //Inicialización de las variables
 
-digit=0, desplaz=0, cae=0
+digit=←, desplaz←0, cae←0
  
 //Entrada de datos
 
