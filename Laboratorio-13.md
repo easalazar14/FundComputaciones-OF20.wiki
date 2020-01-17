@@ -48,6 +48,7 @@ numero numero salida
 18+2 20
 
 20+2 22
+
 2• Diseñe una miniespecificación que dé como salida número en orden invertido del 25 al 0. Presentar cada número
 
 Inicio
@@ -125,6 +126,7 @@ num limite salida
 1
 
 0
+
 3• Diseñe una miniespecificación para Encontrar el número mayor de N números que ingrese el usuario.
 
 Inicio
@@ -160,7 +162,9 @@ Hasta (contador<total)
 
 fin
 
-3 El número mayor es:8 • Diseñe una miniespecificación para resolver lo siguiente: Un vendedor ha realizado N ventas y desea saber cuántas fueron por 10,000 o menos, cuántas fueron por más de 10,000 pero por menos de 20,000, y cuánto fue el monto de las ventas de cadauna y el monto global. Realice un algoritmo para determinar los totales.
+3 El número mayor es:8 
+
+4• Diseñe una miniespecificación para resolver lo siguiente: Un vendedor ha realizado N ventas y desea saber cuántas fueron por 10,000 o menos, cuántas fueron por más de 10,000 pero por menos de 20,000, y cuánto fue el monto de las ventas de cadauna y el monto global. Realice un algoritmo para determinar los totales.
 
 Inicio
 
@@ -218,7 +222,7 @@ s menores 10000:”, menores10mil
 
 Fin
 
-• Realice una miniespecificación para leer las calificaciones de N alumnos y de- termine el número de aprobados y
+5• Realice una miniespecificación para leer las calificaciones de N alumnos y de- termine el número de aprobados y
 
 reprobado
 
@@ -274,4 +278,6 @@ alumnos nota aprobado reprobado salida
 
 7 2
 
-5 3 Aprobados: 2 Reprobados: 3
+5 3 
+
+Aprobados: 2 Reprobados: 3
